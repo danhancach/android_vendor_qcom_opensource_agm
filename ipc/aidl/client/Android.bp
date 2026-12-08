@@ -1,5 +1,5 @@
 cc_library_shared {
-    name: "libagmclient_aidl",
+    name: "libagmclient",
     owner: "qti",
     vendor: true,
 

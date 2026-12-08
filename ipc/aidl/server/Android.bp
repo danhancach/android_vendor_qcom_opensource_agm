@@ -16,6 +16,8 @@ cc_library_shared {
         "Service.cpp",
     ],
 
+    header_libs: ["libagm_headers"],
+
     shared_libs: [
         "libagm",
         "libar-gsl",
